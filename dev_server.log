@@ -1,0 +1,15 @@
+
+> portfolio@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 533ms
+
+○ Compiling / ...
+Missing environment variable: NEXT_PUBLIC_SANITY_DATASET
+Missing environment variable: NEXT_PUBLIC_SANITY_PROJECT_ID
+ GET / 200 in 7.2s (next.js: 6.7s, application-code: 567ms)
+ GET / 200 in 105ms (next.js: 8ms, application-code: 98ms)
+ GET / 200 in 135ms (next.js: 9ms, application-code: 126ms)
